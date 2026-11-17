@@ -35,6 +35,7 @@ header {background-color: #B12307;
 header {display: flex;
       justify-content: space-around;
       align-items: center;
+      flex-wrap: wrap;
 }
 
 
@@ -47,6 +48,31 @@ footer {display: flex;
        height: 400px;
 }
 
-.comida {width: 500px;
-         height: 400px;
+.comida {width: 600px;
+         height: 500px;
+}
+
+
+.npc {width: auto: 90px;
+     height: 50px
+}
+
+nav { background-color: Maroon;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      margin-top: 20px;
+      padding: 5px;
+}
+
+.letra {font-size: 15px;
+        align-items: center;
+}
+
+Button { color: red;
+         background-color:  FireBrick;
+
+}
+
+Button:hover { background-color: #6B3D42
 }
