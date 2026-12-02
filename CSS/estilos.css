@@ -4,17 +4,35 @@ body {
 }
 
 header {display: flex;
-
+   justify-content: space-around;
 }
 
 .redes {width: 90px;
         height: 90px;
       }
 
-.logo {width: 90px;
-       border-radius: 50%;
+.sociales: {
+width: 90px;
+  height: 90px;
 }
 
+.logo {width: 90px;
+       border-radius: 50%;
+     }
+
+     .logo:hover{
+       box-shadow: 0px 0px 15px 15px #ec731e;
+       transform: rotate(360deg);
+}
+
+.logo {
+  display: inline-block;
+  transition: transform .10s ease, box-shadow .10s Ease;
+}
+
+.navi {color: Maroon;
+background-color: FireBrick;
+}
 
 .Maroon { color: Maroon;
   background-color: FireBrick;
@@ -27,6 +45,7 @@ header {display: flex;
 
 h1:hover { color: red;
             background-color: FireBrick;
+            transition: all .6s Ease-in-out;
           }
 
 header {background-color: #B12307;
@@ -42,14 +61,16 @@ header {display: flex;
 footer {display: flex;
         justify-content: space-around;
         align-items: center;
+        margin-top: -870px;
+        padding-top: -900px;
+      }
+
+.mapa {width: 700px;
+       height: 600px;
 }
 
-.mapa {width: 500px;
-       height: 400px;
-}
-
-.comida {width: 600px;
-         height: 500px;
+.comida {width: 500px;
+         height: 300px;
 }
 
 
@@ -57,7 +78,7 @@ footer {display: flex;
      height: 50px
 }
 
-nav { background-color: Maroon;
+nav {background-color: Maroon;
       display: flex;
       justify-content: space-around;
       align-items: center;
@@ -75,4 +96,79 @@ Button { color: red;
 }
 
 Button:hover { background-color: #6B3D42
+}
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+.contenedor-principal {
+display: block;
+gap: 15px;
+width: 100%;
+max-width: 1000px;
+padding: 0px;
+align-items: stretch;
+}
+
+}
+/* SECCIÓN */
+.seccion-prinpipal {
+display: flex;
+flex-direction: column;
+flex: 7;
+min-width: 0px;
+gap: 5px;
+padding: 0px;
+align-items: flex-end;
+}
+
+.ingredientes {
+min-height: 150px;
+padding: 15px;
+}
+
+.Preparacion {
+min-height: 120px;
+padding: 10px;
+}
+
+/* DOS FOTOS */
+.contenido-fotos {
+display: flex;
+gap: 15px;
+margin-top: auto;
+}
+
+.comida {
+flex: 1;
+min-width: 0;
+min-height: 80px;
+padding: 10px;
+}
+
+
+/* ASIDE */
+.barra-lateral {
+display: flex;
+flex-direction: column;
+flex: 3;
+min-width: 80px;
+min-height:80px;
+gap: 15px;
+padding: 10px;
+align-items: baseline;
+position: relative;
+top: -850px;
+left: -10px;
+}
+
+
+.videos {
+display: flex;
+flex: 1;
+min-height: 80px;
+padding: 10px;
 }
