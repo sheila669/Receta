@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Yuyu&display=swap');
+
 body {
   background-image: url("../imagenes/opd.jpg");
   background-attachment: fixed;
@@ -32,6 +35,9 @@ width: 90px;
 
 .navi {color: Maroon;
 background-color: FireBrick;
+font-family: "Yuyu", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .Maroon { color: Maroon;
@@ -41,12 +47,16 @@ background-color: FireBrick;
 .Malefici {color: #701705;
   background-color: FireBrick;
   text-decoration: FireBrick;
-          }
+  font-family: "Henny Penny", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
 
 h1:hover { color: red;
             background-color: FireBrick;
             transition: all .6s Ease-in-out;
           }
+
 
 header {background-color: #B12307;
        }
