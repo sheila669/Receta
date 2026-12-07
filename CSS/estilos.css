@@ -10,8 +10,17 @@ header {display: flex;
    justify-content: space-around;
 }
 
-.redes {width: 90px;
-        height: 90px;
+.redes {width: 200px;
+        height: 200px;
+        top: auto;
+        min-width: 80px;
+        min-height:80px;
+        gap: 15px;
+        padding: 20px;
+        align-items: baseline;
+        position: relative;
+        top: -420px;
+        left: -310px;
       }
 
 .sociales: {
@@ -76,8 +85,19 @@ footer {display: flex;
       }
 
 .mapa {width: 700px;
-       height: 600px;
+       height: 500px;
+       top: auto;
+       min-width: 80px;
+       min-height:80px;
+       gap: 15px;
+       padding: 10px;
+       align-items: baseline;
+       position: relative;
+       top: -400px;
+       left: -200px;
+
 }
+
 
 .comida {width: 500px;
          height: 300px;
