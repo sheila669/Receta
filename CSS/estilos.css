@@ -1,6 +1,45 @@
 @import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Yuyu&display=swap');
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.img, .video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 1200px; /* Crece hasta 1200px en PC, pero se encoge en celular */
+    margin: 0 auto;    /* Centra el contenido */
+    padding: 20px;}
+
+    .columnas {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .caja {
+        width: 30%;
+    }
+
+    /* Estilos específicos para celulares (pantallas menores a 768px de ancho) */
+    @media (max-width: 768px) {
+        .columnas {
+            flex-direction: column; /* Apila los elementos verticalmente */
+        }
+
+        .caja {
+            width: 100%; /* Ocupan todo el ancho del celular */
+            margin-bottom: 15px;
+        }
+    }
+
 body {
   background-image: url("../imagenes/opd.jpg");
   background-attachment: fixed;
@@ -8,6 +47,14 @@ body {
 
 header {display: flex;
    justify-content: space-around;
+}
+
+.nose {width: 100px;
+        height: 100px;
+        min-width: 80px;
+        min-height:80px;
+        gap: 15px;
+        padding: 10px;
 }
 
 .redes {width: 200px;
