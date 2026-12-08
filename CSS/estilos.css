@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Yuyu&display=swap');
 
+
 .container {
 flex-direction: row;
 justify-content: center;
@@ -64,9 +65,15 @@ header {display: flex;
         left: -100px;
       }
 
-.sociales: {
-width: 90px;
-  height: 90px;
+.sociales {
+          width: 200px;
+          height: 200px;
+          min-width: 80px;
+          min-height:80px;
+          align-items: baseline;
+          position: relative;
+          top: -700px;
+          left: -100px;
 }
 
 .logo {width: 90px;
@@ -90,11 +97,11 @@ font-family: "Yuyu", sans-serif;
   font-style: normal;
 }
 
-.Maroon { color: Maroon;
+.zeus { color: Maroon;
   background-color: FireBrick;
 }
 
-.Malefici {color: #701705;
+.zeus {color: #701705;
   background-color: FireBrick;
   text-decoration: FireBrick;
   font-family: "Henny Penny", system-ui;
@@ -125,12 +132,12 @@ footer {display: flex;
         padding-top: -900px;
       }
 
-.mapa {width: 700px;
-       height: 500px;
+.mapa {width: -800px;
+       height: -100px;
        top: -700px;
       left: -100px;
       align-items: baseline;
-    position: relative;
+      position: relative;
 }
 
 

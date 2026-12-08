@@ -7,22 +7,134 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="./CSS/estilos.css">
 
-    <script>
-            alert("¡Bienvenido/a a mi sitio web!");
-        </script>
-
   </head>
   <body>
     <header id="header">
 <img class="logo" src="./imagenes/logo.png" alt="imagen no encontrada">
-    <h1 class="Malefici">Receta de arancini italiano</h1>
+    <h1 class="zeus">Receta de arancini italiano</h1>
 
+    <button id="btn-accesibilidad" aria-label="Activar modo de alto contraste" title="Modo lectura para discapacidad visual">
+  👁️ Alto Contraste
+  </button>
+
+.
+<style>
+#btn-accesibilidad {
+position: fixed;
+bottom: 20px;
+right: 20px;
+z-index: 9999;
+background-color: #000000;
+color: #ffff00;
+border: 2px solid #ffff00;
+padding: 12px 18px;
+font-size: 16px;
+font-weight: bold;
+border-radius: 50px;
+cursor: pointer;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+transition: transform 0.2s ease;
+}
+
+#btn-accesibilidad:hover,
+#btn-accesibilidad:focus {
+transform: scale(1.05);
+outline: 3px solid #ffffff;
+}
+
+body.modo-inclusivo,
+body.modo-inclusivo header,
+body.modo-inclusivo nav,
+body.modo-inclusivo main,
+body.modo-inclusivo section,
+body.modo-inclusivo article,
+body.modo-inclusivo div,
+body.modo-inclusivo footer {
+background-color: #121212 !important;
+background-image: none !important;
+color: #ffffff !important;
+}
+
+body.modo-inclusivo h2,
+body.modo-inclusivo h3,
+body.modo-inclusivo h4,
+body.modo-inclusivo strong,
+body.modo-inclusivo b {
+color: #ffea00 !important;
+}
+
+body.modo-inclusivo p,
+body.modo-inclusivo li,
+body.modo-inclusivo span,
+body.modo-inclusivo td,
+body.modo-inclusivo th {
+color: #f5f5f5 !important;
+font-size: 1.08em !important;
+line-height: 1.6 !important;
+letter-spacing: 0.5px !important;
+}
+
+body.modo-inclusivo a {
+color: #4dd0e1 !important;
+text-decoration: underline !important;
+}
+
+
+body.modo-inclusivo table,
+body.modo-inclusivo th,
+body.modo-inclusivo td,
+body.modo-inclusivo input,
+body.modo-inclusivo textarea {
+border: 1px solid #ffffff !important;
+background-color: #1e1e1e !important;
+color: #ffffff !important;
+}
+
+body.modo-inclusivo #btn-accesibilidad {
+background-color: #ffea00 !important;
+color: #000000 !important;
+border-color: #000000 !important;
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+const boton = document.getElementById("btn-accesibilidad");
+const body = document.body;
+
+if (localStorage.getItem("modoInclusivo") === "activado") {
+body.classList.add("modo-inclusivo");
+boton.textContent = "☀️ Modo Normal";
+boton.setAttribute("aria-pressed", "true");
+}
+
+boton.addEventListener("click", function () {
+body.classList.toggle("modo-inclusivo");
+
+const estaActivo = body.classList.contains("modo-inclusivo");
+
+if (estaActivo) {
+boton.textContent = "☀️ Modo Normal";
+boton.setAttribute("aria-pressed", "true");
+localStorage.setItem("modoInclusivo", "activado");
+} else {
+boton.textContent = "👁️ Alto Contraste";
+boton.setAttribute("aria-pressed", "false");
+localStorage.setItem("modoInclusivo", "desactivado");
+}
+});
+});
+</script>
+
+
+
+.
     <h3><a class="letra"target="_blank" href="https://larancina.es/blog/cultura-italiana/que-son-los-arancini/">¿que es el Arancini?</a></h3>
     <a class="letra" href="#mapal">ir al mapa del local</a>
-    <div class="sociales">
-    <a target="_blank" href="https://www.google.com/goto?url=CAESYwHEIkXXrpwbWr3RtJNlOLcIP-fCo51kUPoECOyfWS5S-ovM1VxyR20-1rk_sxlENGRLEbS8m57MvqWjb6JYl4P2Pl17Pgvs-0jqbPxccWR9C0DyRDMHzr5kpe4i5WHTE4fZ8A&gsessionid=NKCCMYzPVgRRjaBxRB7JmZMkyM-di2ZQrmwyt4dR-sxaPVXwd-wnOg"> <img class="redes"  src="./imagenes/facebookk.png" alt=""> </a>
-    <a target="_blank" href="https://www.google.com/goto?url=CAESVwHEIkXXnXonapPGuCLXHx22MuoakM57q0stgvrk2RyIeUvoD1_Bl4ifmvNW_OnJPkVRH2ZZokzYKCliU8uZzDCirjd9ZxFKxRqsIdEPBMbOXQ7deLONbA&gsessionid=CxrPv9gbE4zvHxMaTub1lwMua_t3OyK6Y3m4c9EG9iLd8TPx0Eqqng">  <img class="redes"  src="./imagenes/instagram.png" alt=""></a>
-    <a target="_blank"href="https://www.youtube.com/results?search_query=como+hacer+un+aranini">  <img  class="redes"  src="./imagenes/youtube.png" alt=""></a>
+    <div class="nose">
+    <a  class="redes"  target="_blank" href="https://www.facebook.com/?locale=es_LA"><img class="redes"  src="./imagenes/facebookk.png" alt=""></a>
+    <a  class="redes" target="_blank" href="https://www.instagram.com/"><img class="redes"  src="./imagenes/instagram.png" alt=""></a>
+    <a  class="redes" target="_blank"href="https://www.youtube.com/"><img  class="redes"  src="./imagenes/youtube.png" alt=""></a>
 
     </div>
     <div>
@@ -37,7 +149,7 @@
 
      <a target="_blank" href="#footer"><img class="npc" src="https://static.vecteezy.com/system/resources/previews/014/527/564/non_2x/red-pc-file-folder-icon-flat-style-vector.jpg" alt=""> </a>
 </nav>
-
+<button onclick="bienvenida()"  type="button" name="button">info del sitio</button>
 <main class="contenedor-principal">
   <div class="ingredientes">
     <h1 class="navi">ingredientes</h1>
@@ -106,15 +218,12 @@
 <section>
   <div class="container">
     <div class="row justify-content-Center">
-      <div class="col-md-4">
-<section class="card"style="max-width: 320px" >
-<img src="./imagenes/mai.jpg" alt="imagen no encontrada">
-<div class="card-body">
-<h4 class="card-tittle">origen del arancini</h4>
-<p class="card-text">Los aranini nacieron en sicilia, Italia, y su origen se asocia tradicionalmente con la dominación árabe de la isla entre los siglos IX y XI, cuando se introdujo el arroz condimentado con azafrán y especias.</p>
-<a href="#" class="btn-solid theme-primary">Go somewhere</a>
-</div>
-</div>
+      <section class="card" style="max-width: 320px">
+      <img src="./imagenes/bab.jpg" alt="imagen no encontrada">
+      <div class="card-body">
+      <h4 class="card-tittle">origen del arancini</h4>
+      <p class="card-text">nacieron en Sicilia, Italia, y su origen se asocia tradicionalmente con la dominación árabe de la isla entre los siglos IX y XI, cuando se introdujo el arroz condimentado con azafrán y especias.</p>
+      <a href="#" class="btn-solid theme-primary">Go somewhere</a>
 </section>
     </div>
   </section>
@@ -125,14 +234,14 @@
     <div class="card-body">
     <h4 class="card-tittle">tiramisu</h4>
     <p class="card-text">postre frío italiano sin horno que alterna capas de bizcochos (como vainillas o savoiardi) humedecidos en café con una crema de queso mascarpone, yemas y azúcar, terminado con cacao amargo en polvo</p>
-    <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+    <a href="https://alicante.com.ar/receta/217-receta-tiramisu/?gad_source=1&gad_campaignid=10185065033&gbraid=0AAAAAC184vn-qkAYihwI_-novV7LdV0vF&gclid=CjwKCAiA8t7YBhB2EiwAzCSaBH6XlyrFZ8nBCj7xmcDPRlr5NsVjtr6Wou80pa2yEacj7efBS9zLGBoCtxoQAvD_BwE" class="btn-solid theme-primary">Go somewhere</a>
   </div>
 </div>
 </div>
 <div class="baby">
 <footer id="footer">
 <iframe id="mapal"class="mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d52548.20590810897!2d-58.450177048234295!3d-34.597513811383614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb007e2ea8d5%3A0xd7822d43fade528c!2sPeppe%20Napoli%20Bs.%20As.!5e0!3m2!1ses-419!2sar!4v1790793421395!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-<div class="sociales">
+<div>
   <img class="redes"  src="./imagenes/facebookk.png" alt="">
   <img class="redes"  src="./imagenes/instagram.png" alt="">
   <img  class="redes"  src="./imagenes/youtube.png" alt="">
@@ -143,5 +252,7 @@
 </footer>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+<script src="./js/script.js"></script>
+
   </body>
 </html>
