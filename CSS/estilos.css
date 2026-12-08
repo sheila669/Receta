@@ -1,43 +1,46 @@
 @import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Yuyu&display=swap');
 
-{tamaño de caja: cuadro de borde;
+.container {
+flex-direction: row;
+justify-content: center;
+}
+.tata {
+  flex-direction: row;
+  justify-content: center;
+min-width: -50px;
 }
 
 .img, .video {
-    mostrar: bloquear;
+  display: block;
 }
 
-.contenedor {
-    ancho: 100%;
-    ancho máximo: 1200px; /* Crece hasta 1200px en PC, pero se encoge en celular */
-    margin: 0 auto; /* Centra el contenido */
-    padding: 20px;}
+.container {
+  width: 100%;
+  max-width: 1200px; /* Grows up to 1200px on PC, shrinks on mobile */
+  margin: 0 auto; /* Centers the content */
+  padding: 20px;
+}
 
-    .columnas {
-        display: flex;
-        justificar contenido: espacio entre;
-    }
+.columns {
+  display: flex;
+  justify-content: space-between;
+}
 
-    .caja {
-        ancho: 30%;
-    }
-
-    /* Estilos específicos para celulares (pantallas menores a 768px de ancho) */
-    @media (max-width: 768px) {
-        .columnas {
-            flex-direction: column; /* Apila los elementos verticalmente */
-        }
-
-        .caja {
-            width: 100%; /* Ocupan todo el ancho del celular */
-            margin-bottom: 15px;
-        }
+.box {
+  width: 30%;
+}
 
 body {
-  background-image: url("../imagenes/opd.jpg");
-  background-attachment: fixed;
+ background-image: url("../imagenes/opd.jpg");
+ background-attachment: fixed;
 }
+
+
+header {display: flex;
+   justify-content: space-around;
+}
+
 
 header {display: flex;
    justify-content: space-around;
@@ -55,8 +58,6 @@ header {display: flex;
         height: 200px;
         min-width: 80px;
         min-height:80px;
-        gap: 15px;
-        padding: 10px;
         align-items: baseline;
         position: relative;
         top: -700px;
@@ -126,15 +127,10 @@ footer {display: flex;
 
 .mapa {width: 700px;
        height: 500px;
-       min-width: 80px;
-       min-height:80px;
-       gap: 15px;
-       padding: 10px;
-       align-items: baseline;
-       position: relative;
        top: -700px;
-       left: -100px;
-
+      left: -100px;
+      align-items: baseline;
+    position: relative;
 }
 
 
@@ -186,7 +182,6 @@ align-items: stretch;
 /* SECCIÓN */
 .seccion-prinpipal {
 display: flex;
-flex-direction: column;
 flex: 7;
 min-width: 0px;
 gap: 5px;
@@ -222,7 +217,6 @@ padding: 10px;
 /* ASIDE */
 .barra-lateral {
 display: flex;
-flex-direction: column;
 flex: 3;
 min-width: 80px;
 min-height:80px;
@@ -230,7 +224,7 @@ gap: 15px;
 padding: 10px;
 align-items: baseline;
 position: relative;
-top: -850px;
+top: -1200px;
 left: -10px;
 }
 
